@@ -1,0 +1,2 @@
+https://saparproxy.duckdns.org:21486/akyl/
+https://arpakylym.duckdns.org:20555/akyl/
